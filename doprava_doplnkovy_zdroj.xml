@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
  <channel>
-  <title>Doprava – nastavení účtu MC (doplňkový zdroj, 2026-11-24)</title>
+  <title>Doprava – nastavení účtu MC (doplňkový zdroj, 2026-12-02)</title>
   <item>
    <g:id>593</g:id>
    <g:shipping>
@@ -1335,6 +1335,12 @@
    </g:shipping>
   </item>
   <item>
+   <g:id>4895</g:id>
+   <g:shipping>
+    <g:country>CZ</g:country>
+   </g:shipping>
+  </item>
+  <item>
    <g:id>4896</g:id>
    <g:shipping>
     <g:country>CZ</g:country>
@@ -1833,6 +1839,12 @@
    </g:shipping>
   </item>
   <item>
+   <g:id>5073</g:id>
+   <g:shipping>
+    <g:country>CZ</g:country>
+   </g:shipping>
+  </item>
+  <item>
    <g:id>5074</g:id>
    <g:shipping>
     <g:country>CZ</g:country>
@@ -1906,6 +1918,12 @@
   </item>
   <item>
    <g:id>5099</g:id>
+   <g:shipping>
+    <g:country>CZ</g:country>
+   </g:shipping>
+  </item>
+  <item>
+   <g:id>5101</g:id>
    <g:shipping>
     <g:country>CZ</g:country>
    </g:shipping>
@@ -3742,6 +3760,12 @@
   </item>
   <item>
    <g:id>5859</g:id>
+   <g:shipping>
+    <g:country>CZ</g:country>
+   </g:shipping>
+  </item>
+  <item>
+   <g:id>5860</g:id>
    <g:shipping>
     <g:country>CZ</g:country>
    </g:shipping>
