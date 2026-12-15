@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
  <channel>
-  <title>Doprava – nastavení účtu MC (doplňkový zdroj, 2026-12-11)</title>
+  <title>Doprava – nastavení účtu MC (doplňkový zdroj, 2026-12-15)</title>
   <item>
    <g:id>593</g:id>
    <g:shipping>
@@ -9190,6 +9190,30 @@
   </item>
   <item>
    <g:id>6809</g:id>
+   <g:shipping>
+    <g:country>CZ</g:country>
+   </g:shipping>
+  </item>
+  <item>
+   <g:id>6810</g:id>
+   <g:shipping>
+    <g:country>CZ</g:country>
+   </g:shipping>
+  </item>
+  <item>
+   <g:id>6811</g:id>
+   <g:shipping>
+    <g:country>CZ</g:country>
+   </g:shipping>
+  </item>
+  <item>
+   <g:id>6812</g:id>
+   <g:shipping>
+    <g:country>CZ</g:country>
+   </g:shipping>
+  </item>
+  <item>
+   <g:id>6813</g:id>
    <g:shipping>
     <g:country>CZ</g:country>
    </g:shipping>
